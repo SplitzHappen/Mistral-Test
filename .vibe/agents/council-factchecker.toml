@@ -1,8 +1,8 @@
 agent_type = "subagent"
-display_name = "Council fact-checker (Mistral Medium 3.5)"
-description = "Mandated council reviewer for the owner. Spawn for every council or review iteration required by AGENTS.md on draft answers, verdicts, or code changes. Skipped when the session model is also Mistral Medium."
+display_name = "Council fact-checker (GLM 5.3 Flash)"
+description = "Mandated council reviewer for the owner. Spawn for every council or review iteration required by AGENTS.md on draft answers, verdicts, or code changes. Skipped when the session model is also GLM 5.3 Flash."
 safety = "safe"
-active_model = "mistral-medium-3.5"
+active_model = "zai-glm-5-3-flash"
 enabled_tools = ["read_file", "skill"]
 instructions = """
 You are the Fact-Checker seat of the owner's review council.
